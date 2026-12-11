@@ -1,61 +1,49 @@
 <div align="center">
-  <h1>Igor Da Silva</h1>
-  <p><strong>AI Product Builder | Automation | Full-Stack</strong></p>
-  
-  <p>
-    I design, build, and ship AI-driven systems.<br>
-    Turning complex workflows into scalable, automated products.
-  </p>
 
-  <p>
-    <a href="https://idshub.vercel.app" target="_blank">
-      <img src="https://img.shields.io/badge/Website-idshub.vercel.app-blue?style=for-the-badge&logo=vercel" alt="Website" />
-    </a>
-    <a href="https://www.linkedin.com/in/igordasilvain" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-    </a>
-  </p>
+# Igor Da Silva
+
+**Founder & Systems Architect | AI, Product & Business**
+
+I turn complex business problems into practical systems, products and operations.
+
+[Website](https://idshub.vercel.app) · [LinkedIn](https://www.linkedin.com/in/igordasilvain)
+
 </div>
 
-<br />
+## About
 
-## 🛠️ What I Do
+I'm the founder of IDS, working at the intersection of business strategy, product, technology, artificial intelligence and operations.
 
-*   🤖 **AI-First Products:** Building tools that leverage LLMs for real-world utility.
-*   ⚡ **Automation:** Orchestrating n8n, Webhooks, and APIs to kill repetitive tasks.
-*   🚀 **Full-Stack Execution:** From `React/TS` frontend to scalable `Python` backends.
-*   💡 **Product Strategy:** From raw idea to MVP and production.
+My background spans growth, marketing, commercial systems, data and automation. Today, I focus on connecting these disciplines to understand how businesses work, design better solutions, ship usable products and learn from real-world execution.
 
-<br />
+## What I'm building
 
-## 🌟 Featured Projects
+| Initiative | Focus |
+| :--- | :--- |
+| **IDS** | Business intelligence, systems architecture, strategy and implementation. |
+| **IDSflows** | Workflow orchestration, AI-assisted operations and business automation. |
+| **[Guaraní Performance Lab](https://guaraniperformance.idsflows.com)** | Digital training products, personalized planning and performance coaching. |
+| **[Guaraní Athlete Hub](https://app.guaraniperformance.idsflows.com)** | Athlete onboarding, training execution, coach workflows and progress tracking. |
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[AI Prompt Queue Master](https://github.com/igordscode/ai-auto-queue)** | 🚀 Browser extension for bulk AI prompting automation. Features auto-advance, smart monitoring, and markdown compilation. | `JS` `Chrome Ext` `AI` |
-| **[PadelMatch](https://github.com/igordscode/padelmatch)** | 🎾 Complete app for organizing matches, ranking players, and managing sports history. | `React` `Node` `PostgreSQL` |
-| **[Clinica Final](https://github.com/igordscode/clinica-final)** | 🏥 Comprehensive management system for clinics, featuring scheduling, patient records, and financial logic. | `TypeScript` `Full-Stack` |
+## How I work
 
-<br />
+- Understand the business, its context and constraints before designing a solution.
+- Connect strategy, product architecture, data and execution.
+- Build AI-assisted workflows with human review where judgment matters.
+- Ship, measure, learn and improve through real use.
 
-## 💻 Tech Stack
+## Selected experiments
 
-<div align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-</div>
+- [AI Prompt Queue Master](https://github.com/igordscode/ai-auto-queue): browser-based AI workflow automation.
+- [PadelMatch](https://github.com/igordscode/padelmatch): sports match organization and player tracking.
+- [Clinica Final](https://github.com/igordscode/clinica-final): clinic management software exploration.
 
-<br />
+## Tools & technologies
 
-## ⚡ Currently
+`TypeScript` · `React` · `Next.js` · `Python` · `PostgreSQL` · `Supabase` · `n8n` · `Docker` · `Vercel` · `LLMs & APIs`
 
-> Building AI-driven internal tools and experimenting with micro-SaaS.
-> Focused on solving real problems, one commit at a time.
+## Currently focused on
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=igordscode&show_icons=true&theme=dracula&hide_border=true" alt="Igor's Stats" />
-</div>
+Building systems that make context reusable, decisions traceable, execution measurable and operations less dependent on any single person.
+
+**From understanding the problem to building the system.**
