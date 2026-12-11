@@ -1,11 +1,8 @@
 <div align="center">
 
-# Igor Da Silva
+<img src="./assets/profile-banner.svg" alt="Igor Da Silva | Founder &amp; Systems Architect" width="100%" />
 
-### Founder & Systems Architect
-**AI · Product · Business · Automation**
-
-Turning complex business problems into systems that work.
+**Turning complex business problems into systems that work.**
 
 <a href="https://idshub.vercel.app"><img src="https://img.shields.io/badge/IDS-Explore%20my%20work-18181B?style=for-the-badge&logo=vercel&logoColor=white" alt="IDS" /></a>
 <a href="https://www.linkedin.com/in/igordasilvain"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
