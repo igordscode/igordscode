@@ -105,8 +105,8 @@ Athlete onboarding, coach workflows, training execution and progress tracking.
 | Project | Description |
 | :--- | :--- |
 | [AI Prompt Queue Master](https://github.com/igordscode/ai-auto-queue) | Browser-based AI workflow automation |
-| [PadelMatch](https://github.com/igordscode/padelmatch) | Sports match organization and player tracking |
-| [Clinica Final](https://github.com/igordscode/clinica-final) | Clinic management software exploration |
+| [PadelMatch](https://github.com/igordscode/PadelMatch-) | Sports match organization and player tracking |
+| [Clinica Final](https://github.com/igordscode/clinicai-final) | Clinic management software exploration |
 
 ## 📊 GitHub activity
 
