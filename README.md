@@ -2,124 +2,104 @@
 
 <img src="./assets/profile-banner.svg" alt="Igor Da Silva | Founder &amp; Systems Architect" width="100%" />
 
-**Turning complex business problems into systems that work.**
+### Founder @ IDS · Business &amp; Systems Architect
 
-<a href="https://idshub.vercel.app"><img src="https://img.shields.io/badge/IDS-Explore%20my%20work-18181B?style=for-the-badge&logo=vercel&logoColor=white" alt="IDS" /></a>
-<a href="https://www.linkedin.com/in/igordasilvain"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://guaraniperformance.idsflows.com"><img src="https://img.shields.io/badge/Guaran%C3%AD-Performance%20Lab-123D32?style=for-the-badge&logoColor=white" alt="Guaraní Performance Lab" /></a>
+Strategy · Product · Applied AI · Growth · Operations
+
+**Building systems that connect business strategy, technology and execution.**
+
+Ciudad del Este, Paraguay · Working across Brazil and Paraguay · PT / ES / EN
+
+[IDS](https://idshub.vercel.app) · [Guaraní Performance Lab](https://guaraniperformance.idsflows.com) · [LinkedIn](https://www.linkedin.com/in/igordasilvain)
 
 </div>
 
 ---
 
-## ◈ About me
+## About
 
-I'm the founder of **IDS**, building at the intersection of business strategy, product, technology and AI.
+I came to technology through business, not the other way around.
 
-My background in growth, marketing, data and commercial operations shapes how I approach engineering: understand the problem first, design the right system, then build, measure and improve.
+My background is in growth, digital marketing, paid media, commercial operations and project leadership. Today I take a business problem, study how the operation really works, design the system, build it, and then think about rollout, distribution, monetization and how it evolves.
 
 ```text
-Understand → Architect → Build → Measure → Evolve
+Understand the problem → Architect the system → Build the solution → Measure what matters → Evolve
 ```
 
-## 🚀 What I'm building
+## What I do
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### IDS
-<img src="https://img.shields.io/badge/BUSINESS-SYSTEMS-18181B?style=flat-square" alt="Business systems" />
-
-Business intelligence, strategy, systems architecture and implementation.
-
-[Explore IDS ↗](https://idshub.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-### IDSflows
-<img src="https://img.shields.io/badge/AI-AUTOMATION-6366F1?style=flat-square" alt="AI automation" />
-
-Workflow orchestration, AI-assisted operations and reusable business infrastructure.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Guaraní Performance Lab
-<img src="https://img.shields.io/badge/SPORTS-PERFORMANCE-123D32?style=flat-square&labelColor=080B08" alt="Sports performance" />
-
-Digital training products, personalized planning and performance coaching.
-
-[Explore Guaraní ↗](https://guaraniperformance.idsflows.com)
-
-</td>
-<td width="50%" valign="top">
-
-### Guaraní Athlete Hub
-<img src="https://img.shields.io/badge/PRODUCT-ATHLETE%20TECH-DDB54C?style=flat-square&labelColor=080B08" alt="Athlete technology" />
-
-Athlete onboarding, coach workflows, training execution and progress tracking.
-
-[Open Athlete Hub ↗](https://app.guaraniperformance.idsflows.com)
-
-</td>
-</tr>
-</table>
-
-## ⚡ Areas of focus
-
-| Business & Product | Technology & Systems |
+| | |
 | :--- | :--- |
-| Product strategy and architecture | AI agents and LLM workflows |
-| Go-to-market and growth | Automation and integrations |
-| Commercial systems and operations | Full-stack product development |
-| Business intelligence and measurement | Data architecture and infrastructure |
+| **Business Strategy &amp; Architecture** | Diagnosis, business models, operating architecture, commercial strategy. |
+| **Applied AI &amp; Agentic Systems** | Specialized agents, orchestration, contextual knowledge, AI-assisted workflows with human review. |
+| **Product &amp; Systems Engineering** | SaaS and operational platforms, data models, integrations, AI-assisted development. |
+| **Growth &amp; Revenue Operations** | Go-to-market, acquisition, CRM, paid media, sales funnels, monetization. |
+| **Automation &amp; Data Infrastructure** | WhatsApp, APIs, webhooks, pipelines, reporting. |
+| **Human Performance &amp; Technology** | Applying technology, data and sports knowledge to athletic performance, through Guaraní Performance Lab. |
 
-## 🛠 Technology stack
+## What I'm building
 
-<div align="center">
+Status is stated honestly: **Live** means real users today, **In development** means working software that is still evolving, **Prototype** and **Research** mean exactly that.
 
-**Product engineering**
+### Guaraní Performance Lab · Live
+Sports performance brand for Padel, Gym and Combat, based in Ciudad del Este.
 
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+- **[Website](https://github.com/igordscode/guarani-performance)** · *Live.* Next.js 15, React 19, TypeScript. Paraguayan Spanish and Brazilian Portuguese.
+- **[Athlete Hub + Coach Hub](https://app.guaraniperformance.idsflows.com)** · *Live, first athletes onboarded.* One mobile-first app: Google sign-in, checkout access codes, invite links, assessments, and training plans imported as drafts that a coach reviews before publishing. React, Vite, Supabase.
 
-**AI, data & infrastructure**
+### idsflows · In development
+WhatsApp-first CRM and automation platform for small businesses. *(private repository)*
 
-<img src="https://img.shields.io/badge/OpenAI-18181B?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-<img src="https://img.shields.io/badge/Supabase-18181B?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+- Multi-tenant WhatsApp inbox built from scratch: Next.js 16, Postgres, Drizzle ORM, Evolution API, real-time with Postgres LISTEN/NOTIFY and SSE.
+- Visual flow builder, lead triage with rules and AI (preview, review, undo), AI reply suggestions and receipt reading. AI suggests; the team confirms.
 
-</div>
+### IDS · Live
+Consulting and product studio. Service ladder: diagnosis → project → monthly execution → platform. [idshub.vercel.app](https://idshub.vercel.app)
 
-## 📂 Selected projects & experiments
+### IDS Operating System · Research and prototypes
+An evolving architecture to connect knowledge, decisions, agents, projects and execution. Explored so far in private prototypes: a business operating system for venture builders, a multi-agent business diagnosis system (Python, CrewAI), and a collaborative decision canvas with meeting memory.
 
-| Project | Description |
+## Selected applied work
+
+Built for real operations in Brazil and Paraguay. Client names stay private.
+
+| Domain | What was built |
 | :--- | :--- |
-| [AI Prompt Queue Master](https://github.com/igordscode/ai-auto-queue) | Browser-based AI workflow automation |
-| [PadelMatch](https://github.com/igordscode/PadelMatch-) | Sports match organization and player tracking |
-| [Clinica Final](https://github.com/igordscode/clinicai-final) | Clinic management software exploration |
+| **Healthcare &amp; pharmacy** | Websites, digital journeys and AI-assisted customer service for a compounding pharmacy. |
+| **Commercial intelligence** | CRM, lead qualification, WhatsApp integrations and sales pipelines. |
+| **Operations platforms** | Equipment rental management, product catalogs with admin, manufacturing and logistics prototypes. |
+| **Sports technology** | Athlete onboarding, training programs and progress tracking. |
+| **Web presence** | Sites and landing pages for retail, real estate, events and local services. |
 
-## 📊 GitHub activity
+## Open source and experiments
 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=igordscode&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=igordscode&layout=compact&theme=transparent&hide_border=true" alt="Repository language statistics" />
-</div>
+| Project | What it is |
+| :--- | :--- |
+| [AI Prompt Queue Master](https://github.com/igordscode/ai-auto-queue) | Chrome extension that runs a prompt queue in AI chats and compiles the session into one Markdown file. |
+| [Repo Context Generator](https://github.com/igordscode/repo-context-generator) | CLI that turns a repository into one Markdown file to give LLMs context. |
+| [PadelMatch](https://github.com/igordscode/PadelMatch-) | Mobile MVP to organize padel games: lobby, serve control, live score, rankings. |
+| [IDS Flows OS](https://github.com/igordscode/ids-flows-os) | Earlier prototype of idsflows: WhatsApp CRM, live chat, AI agent setup. |
+
+## How I build
+
+- **Multi-agent workflow.** ChatGPT for architecture and briefs, Google AI Studio for first versions, Codex and Claude Code for engineering, QA and deploy. Decisions are documented in Notion.
+- **Human in the loop.** AI drafts, suggests and extracts. A person approves anything that is published, charged or sent.
+- **Lean and incremental.** Ship small, validate with real users, then evolve.
+
+## Tools
+
+**Product:** TypeScript · React · Next.js · Vite · Node.js · Python<br>
+**Data &amp; infrastructure:** PostgreSQL · Supabase · Drizzle · Docker · Vercel · Easypanel<br>
+**AI &amp; automation:** OpenAI · Claude · Gemini · CrewAI · n8n · Evolution API · webhooks · MCP<br>
+**Business:** CRM · Meta Ads · Google Ads · GA4 · Notion · Figma
+
+## Current interests
+
+Agentic systems and human-AI collaboration · context engineering and knowledge architecture · business operating systems · AI-native product development · human performance and sports technology.
 
 ---
 
 <div align="center">
-
-**Building systems that make knowledge reusable, decisions traceable and execution measurable.**
 
 <sub>Business · Technology · Human Performance</sub>
 
